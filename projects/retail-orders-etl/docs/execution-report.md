@@ -1,59 +1,39 @@
-# Retail Orders ETL — Execution Report
+# ETL Execution Report
 
-**Tested:** 2026-12-13  
-**Source:** The committed `pipeline.py`, `test_pipeline.py`, and `raw_orders.csv` files fetched from this repository's default branch.  
-**Runtime:** Python 3
+**Run date:** 13 December 2026
 
-## Execution
+## Pipeline result
 
-Command:
-
-```bash
-python src/pipeline.py
-```
-
-Result:
-
-```text
-ETL complete: 10 input, 7 valid, 2 rejected, 1 duplicates removed
-```
-
-Exit code: `0`.
+- Input records: 10
+- Valid records: 7
+- Rejected records: 2
+- Duplicate records removed: 1
+- Pipeline exit code: 0
 
 ## Unit tests
 
-Command:
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-Result:
-
-- `test_cancelled_order_is_rejected` — PASS
-- `test_duplicate_is_removed` — PASS
-- `test_non_positive_amount_is_rejected` — PASS
-- `test_valid_order_is_kept` — PASS
-
-**4 tests passed; 0 failed.** Test process exit code: `0`.
-
-## Generated output checks
-
-| Output | Verified result |
+| Test | Result |
 |---|---|
-| `bronze_orders.csv` | Preserved all 10 input rows |
-| `silver_orders.csv` | 7 valid completed orders |
-| `gold_sales_by_category.csv` | Aggregated category revenue and order counts |
-| `data_quality_report.csv` | 10 input, 7 valid, 2 rejected, 1 duplicate removed |
+| Duplicate order removal | PASS |
+| Cancelled order rejection | PASS |
+| Non-positive amount rejection | PASS |
+| Valid order retention | PASS |
 
-### Gold aggregation
+**Result:** 4 tests passed, 0 failed.
 
-| Category | Orders | Revenue |
+## Gold output
+
+| Category | Order count | Revenue |
 |---|---:|---:|
 | Books | 2 | 550.00 |
 | Electronics | 3 | 4300.00 |
 | Home | 2 | 1300.00 |
 
-## Scope and limitations
+## Generated files
 
-The pipeline and tests were executed against the exact source files fetched from the repository. The generated CSV outputs were inspected locally. This report does not claim that GitHub Actions or a remote production environment ran the code. The dataset is synthetic.
+- `bronze_orders.csv`
+- `silver_orders.csv`
+- `gold_sales_by_category.csv`
+- `data_quality_report.csv`
+
+The pipeline and unit tests were run against the project source files. The sample data is synthetic.
