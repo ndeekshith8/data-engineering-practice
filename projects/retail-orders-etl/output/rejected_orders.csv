@@ -1,0 +1,3 @@
+order_id,order_date,customer_id,category,amount,status,source_line,reject_reason
+1004,2026-12-02,C004,Books,150,cancelled,5,order_not_completed
+1006,2026-12-03,C006,Home,-50,completed,8,amount_must_be_a_positive_finite_number
