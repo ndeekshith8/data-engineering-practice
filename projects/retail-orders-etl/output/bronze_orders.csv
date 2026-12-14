@@ -1,0 +1,11 @@
+order_id,order_date,customer_id,category,amount,status
+1001,2026-12-01,C001,Electronics,1200,completed
+1002,2026-12-01,C002,Books,250,completed
+1003,2026-12-02,C003,Home,800,completed
+1004,2026-12-02,C004,Books,150,cancelled
+1005,2026-12-03,C005,Electronics,2200,completed
+1005,2026-12-03,C005,Electronics,2200,completed
+1006,2026-12-03,C006,Home,-50,completed
+1007,2026-12-04,C007,Books,300,completed
+1008,2026-12-04,C008,Electronics,900,completed
+1009,2026-12-05,C009,Home,500,completed
