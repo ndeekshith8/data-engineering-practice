@@ -1,0 +1,2 @@
+input_rows,valid_rows,rejected_rows,duplicates_removed,rejection_reasons
+10,7,2,1,amount_must_be_a_positive_finite_number=1; order_not_completed=1
