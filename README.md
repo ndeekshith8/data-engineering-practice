@@ -1,28 +1,34 @@
 # Data Engineering Practice
 
-A practical learning repository documenting my progress in Data Engineering through exercises and projects.
+A practical repository for learning Data Engineering through exercises and tested projects.
 
-## Skills in progress
+## Learning areas
 
-- Python
-- SQL
-- Data cleaning with Pandas
-- PySpark
-- ETL pipelines
-- Data quality and testing
-- AWS data services
+- Databricks and Lakehouse fundamentals
+- Apache Spark and PySpark
+- DataFrames and file operations
+- Delta Lake and Databricks SQL
+- Unity Catalog and data ingestion
+- Bronze-to-Silver transformations
+- Python ETL, validation, and testing
 
-## Repository structure
+## Repository contents
 
-- `docs/` — learning roadmap
+- `docs/` — learning roadmap and progress notes
 - `practice/` — daily exercises
-- `projects/` — hands-on Data Engineering projects
+- `projects/` — complete hands-on projects
 
-## Project: Retail Orders ETL
+## Projects
 
-A Python batch pipeline that processes retail order data through Bronze, Silver, and Gold stages. It includes data validation, duplicate handling, category-level aggregation, and unit tests.
+### Retail Orders ETL
 
-### Run
+A local Python batch pipeline that reads retail orders and creates Bronze, Silver, and Gold outputs. It includes validation, duplicate handling, rejected-record output, category aggregation, and unit tests.
+
+### Day 15 Local ETL
+
+A small exercise that reads six order records, removes a duplicate order ID, and writes five clean records. It demonstrates a local ETL workflow; it is not a deployed Databricks Job.
+
+## Run the Retail Orders ETL
 
 ```bash
 cd projects/retail-orders-etl
@@ -30,4 +36,12 @@ python src/pipeline.py
 python -m unittest discover -s tests -v
 ```
 
-Project details and results are available in the project folder.
+## Run the Day 15 exercise
+
+```bash
+cd practice/day-15-local-etl
+python src/etl.py
+python -m unittest discover -s tests -v
+```
+
+All current Python projects use the standard library and do not require third-party packages.
