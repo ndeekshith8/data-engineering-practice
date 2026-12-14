@@ -1,5 +1,11 @@
 # Daily Practice
 
-Add one folder per practice day when exercises are ready. Each entry should include the problem statement, solution, test cases or query output, and a short note about what was learned.
+Each completed exercise should include:
 
-Only mark work complete when it has actually been attempted and verified.
+- `data/` — input dataset, when required
+- `src/` — executable solution
+- `output/` — generated result from an actual run
+- `tests/` — automated checks, where applicable
+- `README.md` — objective, run commands, and verified result
+
+The current Day 15 local ETL exercise is available in `day-15-local-etl/`. Add earlier day notebooks and queries only from the actual learning work; do not mark missing evidence as completed.
