@@ -1,13 +1,23 @@
 # 31-Day Data Engineering Roadmap
 
-| Days | Focus | Practical outcome |
+| Days | Focus | Practical direction |
 |---|---|---|
-| 1–5 | Python and SQL foundations | Queries and Python exercises |
-| 6–10 | Data cleaning and Pandas | Clean datasets and analysis |
-| 11–15 | PySpark foundations | Distributed data transformations |
-| 16–20 | ETL and Delta Lake concepts | Layered data pipeline |
-| 21–23 | Data quality and orchestration | Validation and workflow practice |
-| 24–27 | AWS data services | Cloud storage and ETL fundamentals |
-| 28–31 | End-to-end project | Tested, documented portfolio project |
+| 1–2 | Databricks introduction and Lakehouse | Understand the platform and Lakehouse architecture |
+| 3–4 | Workspace, notebooks, and compute | Navigate the workspace and understand notebook compute |
+| 5–6 | Apache Spark and PySpark | Learn Spark concepts and PySpark basics |
+| 7–8 | PySpark DataFrames | Create and transform DataFrames |
+| 9 | Reading and writing data | Work with common data file formats |
+| 10 | Delta Lake | Understand Delta tables and transaction concepts |
+| 11 | Databricks SQL | Query data using SQL |
+| 12 | Unity Catalog | Understand governance and data organization |
+| 13 | Data ingestion and Auto Loader | Learn incremental file ingestion concepts |
+| 14 | Bronze-to-Silver transformations | Clean and validate incoming records |
+| 15 | Jobs and Workflows | Understand scheduled and orchestrated Databricks tasks; complete the local ETL exercise |
+| 16–20 | Incremental ETL and Delta Lake practice | Build and test reusable data pipelines |
+| 21–23 | Data quality and orchestration | Add validation, monitoring, and workflow controls |
+| 24–27 | AWS data services | Practise cloud storage and managed data services |
+| 28–31 | End-to-end project | Build, test, document, and publish a complete project |
 
-Track each day with the task, completion status, result, and evidence link. Do not claim a platform certificate unless it was actually earned.
+## Evidence standard
+
+For each practical day, add the exercise or project source, input data, actual output, tests or query results, and a concise README. Record a platform badge or certificate only after it has been earned. A local simulation must not be described as a deployed Databricks or AWS workload.
