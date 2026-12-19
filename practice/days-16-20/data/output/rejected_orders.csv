@@ -1,0 +1,4 @@
+order_id,order_date,customer_id,product,quantity,unit_price,status,source_line,reject_reason
+103,2026-12-17,,Monitor,1,8500,completed,4,missing_required_fields: customer_id
+104,2026-12-17,C004,Monitor,-2,8500,completed,5,quantity_must_be_positive
+106,2026-12-18,C006,Webcam,1,2200,cancelled,8,order_not_completed
