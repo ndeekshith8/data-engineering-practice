@@ -29,3 +29,8 @@ Local verification completed successfully on 2026-12-19.
 - `python -m unittest discover -s tests -v`: 10 tests passed; 0 failures and 0 errors.
 
 The generated CSV outputs are included in `data/output/`.
+
+
+## PySpark extension runtime check
+
+The PySpark implementation and optional integration test have been added under `pyspark/`. A runtime check was attempted on 2026-12-20. Java 21 was present, but PySpark was not installed. Installing PySpark could not complete because the package index was unreachable from the execution environment. Therefore the Spark integration test and Parquet output generation remain **not runtime-verified**. This is an environment limitation, not a passing test result. Run the instructions in `pyspark/README.md` in a Java-compatible environment to complete verification.
