@@ -6,7 +6,7 @@ This folder adds a distributed-processing implementation of Project 1. It reads 
 
 - Python 3.10+
 - Java runtime supported by your Spark release
-- PySpark 3.4+ (Spark SQL `try_cast` is used for safe numeric parsing)
+- PySpark 3.5+ (Spark SQL `try_cast` and `try_to_timestamp` are used for safe parsing)
 
 Install PySpark locally:
 
@@ -53,4 +53,4 @@ silver.show(truncate=False)
 
 The implementation reads all source columns as strings first, then performs explicit validation and safe casts. Invalid rows are written separately with a rejection reason. Duplicate detection runs after validation, consistent with the original Python implementation.
 
-The Spark pipeline has not been executed as part of this repository upload unless a successful Spark runtime test is recorded in the execution report. Install a compatible Java and PySpark environment and run the command above to perform the runtime check.
+Runtime verification note: the Spark code and optional integration test are committed, but a live Spark run has not yet passed. The current verification environment has Java 21 but no PySpark installation, and package installation could not reach the package index. Install PySpark 3.5+ in a Java-compatible environment and run the command above before treating Spark execution as verified.
