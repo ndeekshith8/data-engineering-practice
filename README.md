@@ -17,8 +17,24 @@ A practical repository for learning Data Engineering through exercises and teste
 - `docs/` — learning roadmap and progress notes
 - `practice/` — daily exercises
 - `projects/` — complete hands-on projects
+- `project 1/` — retail sales ETL mini-project integrating concepts through Day 20
 
 ## Projects
+
+### Project 1 — Retail Sales Data Pipeline
+
+A local Python batch pipeline that processes a synthetic retail-orders dataset through Bronze, Silver, and Gold layers. It includes validation, duplicate handling, rejected-record output, daily/category aggregation, a quality report, a dependent workflow runner, and tests.
+
+Verified locally: 12 input records, 8 valid, 3 rejected, 1 duplicate removed, 7 Gold summary rows, and 10 passing tests.
+
+Run it:
+
+```bash
+cd "project 1"
+python src/pipeline.py
+python src/workflow.py
+python -m unittest discover -s tests -v
+```
 
 ### Retail Orders ETL
 
