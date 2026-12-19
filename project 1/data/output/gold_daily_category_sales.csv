@@ -1,0 +1,8 @@
+order_date,category,order_count,units_sold,revenue
+2026-12-01,Accessories,2,5,2700.00
+2026-12-01,Electronics,1,1,8500.00
+2026-12-02,Accessories,1,5,750.00
+2026-12-02,Electronics,1,2,3600.00
+2026-12-02,Home,1,2,1900.00
+2026-12-03,Electronics,1,1,2200.00
+2026-12-03,Stationery,1,4,320.00
