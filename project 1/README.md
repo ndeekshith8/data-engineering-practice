@@ -49,8 +49,9 @@ project 1/
 
 ## Requirements
 
-- Python 3.10 or later
-- No third-party packages
+- Python 3.10 or later for the base pipeline
+- No third-party packages for the base pipeline
+- Optional: Java and PySpark 3.4+ for the Spark extension
 
 ## Run the pipeline
 
@@ -71,6 +72,10 @@ python src/workflow.py
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## PySpark and Databricks extension
+
+The `pyspark/` folder contains a Spark implementation that writes Parquet Bronze, Silver, Gold, rejected-record, and quality-report datasets. See `pyspark/README.md` for local commands. The `databricks/README.md` explains how to configure it as a Databricks Python task. The Spark runtime and Databricks Job still need to be run in an environment with those services installed.
 
 ## Output files
 
