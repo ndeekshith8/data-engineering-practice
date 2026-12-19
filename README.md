@@ -17,7 +17,7 @@ A practical repository for learning Data Engineering through exercises and teste
 - `docs/` — learning roadmap and progress notes
 - `practice/` — daily exercises
 - `projects/` — complete hands-on projects
-- `project 1/` — retail sales ETL mini-project integrating concepts through Day 20
+- `project 1/` — retail sales ETL mini-project integrating concepts through Day 20, with a PySpark extension and Databricks run guide
 
 ## Projects
 
@@ -25,7 +25,7 @@ A practical repository for learning Data Engineering through exercises and teste
 
 A local Python batch pipeline that processes a synthetic retail-orders dataset through Bronze, Silver, and Gold layers. It includes validation, duplicate handling, rejected-record output, daily/category aggregation, a quality report, a dependent workflow runner, and tests.
 
-Verified locally: 12 input records, 8 valid, 3 rejected, 1 duplicate removed, 7 Gold summary rows, and 10 passing tests.
+Base Python pipeline verified locally: 12 input records, 8 valid, 3 rejected, 1 duplicate removed, 7 Gold summary rows, and 10 passing tests. A PySpark implementation and Databricks execution guide are included; the Spark runtime has not yet been executed.
 
 Run it:
 
