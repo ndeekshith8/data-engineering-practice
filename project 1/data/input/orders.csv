@@ -1,0 +1,13 @@
+order_id,order_date,customer_id,product,category,quantity,unit_price,status
+R1001,2026-12-01,C001,Keyboard,Accessories,2,750.00,completed
+R1002,2026-12-01,C002,Mouse,Accessories,3,400.00,completed
+R1003,2026-12-01,C003,Monitor,Electronics,1,8500.00,completed
+R1004,2026-12-02,C004,USB Cable,Accessories,5,150.00,completed
+R1005,2026-12-02,C005,Webcam,Electronics,2,1800.00,completed
+R1006,2026-12-02,C006,Desk Lamp,Home,2,950.00,completed
+R1007,2026-12-03,C007,Headset,Electronics,1,2200.00,completed
+R1007,2026-12-03,C007,Headset,Electronics,1,2200.00,completed
+R1008,2026-12-03,C008,Notebook,Stationery,4,80.00,completed
+R1009,2026-12-03,,Monitor,Electronics,1,8500.00,completed
+R1010,2026-12-04,C010,Mouse,Accessories,-2,400.00,completed
+R1011,2026-12-04,C011,Desk Chair,Home,1,4500.00,cancelled
