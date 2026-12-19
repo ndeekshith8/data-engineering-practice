@@ -1,0 +1,8 @@
+order_id,order_date,customer_id,product,quantity,unit_price,status
+101,2026-12-16,C001,Keyboard,2,750,completed
+102,2026-12-16,C002,Mouse,3,400,completed
+103,2026-12-17,,Monitor,1,8500,completed
+104,2026-12-17,C004,Monitor,-2,8500,completed
+105,2026-12-18,C005,USB Cable,5,150,completed
+101,2026-12-16,C001,Keyboard,2,750,completed
+106,2026-12-18,C006,Webcam,1,2200,cancelled
