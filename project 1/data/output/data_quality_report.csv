@@ -1,0 +1,2 @@
+input_records,valid_records,rejected_records,duplicate_records_removed,rejection_reasons
+12,8,3,1,missing_required_fields:customer_id=1;order_not_completed=1;quantity_must_be_positive=1
