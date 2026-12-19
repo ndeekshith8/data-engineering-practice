@@ -1,0 +1,11 @@
+{
+  "input_records": 7,
+  "valid_records": 3,
+  "invalid_records": 3,
+  "duplicate_records": 1,
+  "rejection_reasons": {
+    "missing_required_fields: customer_id": 1,
+    "order_not_completed": 1,
+    "quantity_must_be_positive": 1
+  }
+}
