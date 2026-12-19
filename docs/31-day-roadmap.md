@@ -13,7 +13,7 @@
 | 13 | Data ingestion and Auto Loader | Learn incremental file ingestion concepts |
 | 14 | Bronze-to-Silver transformations | Clean and validate incoming records |
 | 15 | Jobs and Workflows | Understand scheduled and orchestrated Databricks tasks; complete the local ETL exercise |
-| 16–20 | Incremental ETL and Delta Lake practice | Build and test reusable data pipelines |
+| 16–20 | Workflow dependencies, scheduling, monitoring, data quality, and ETL practice | See `practice/days-16-20/` for the local implementation, data, outputs, and tests |
 | 21–23 | Data quality and orchestration | Add validation, monitoring, and workflow controls |
 | 24–27 | AWS data services | Practise cloud storage and managed data services |
 | 28–31 | End-to-end project | Build, test, document, and publish a complete project |
