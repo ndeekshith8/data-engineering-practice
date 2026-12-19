@@ -44,4 +44,14 @@ python src/etl.py
 python -m unittest discover -s tests -v
 ```
 
+### Days 16–20 practice
+
+A verified local practice package covering workflow dependencies, scheduling design, monitoring, data quality, and an integrated ETL pipeline is available in `practice/days-16-20/`. See its README for execution instructions and scope notes.
+
+```bash
+cd practice/days-16-20
+python src/pipeline.py
+python -m unittest discover -s tests -v
+```
+
 All current Python projects use the standard library and do not require third-party packages.
