@@ -9,7 +9,6 @@ from pathlib import Path
 
 try:
     from pyspark.sql import SparkSession
-    from pyspark_pipeline_placeholder import unused  # replaced below
 except ImportError:
     SparkSession = None
 
