@@ -1,0 +1,4 @@
+order_id,order_date,customer_id,product,category,quantity,unit_price,status,source_line,reject_reason
+R1009,2026-12-03,,Monitor,Electronics,1,8500.00,completed,11,missing_required_fields:customer_id
+R1010,2026-12-04,C010,Mouse,Accessories,-2,400.00,completed,12,quantity_must_be_positive
+R1011,2026-12-04,C011,Desk Chair,Home,1,4500.00,cancelled,13,order_not_completed
