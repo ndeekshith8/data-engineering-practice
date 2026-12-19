@@ -10,9 +10,7 @@ Run as a Databricks Python task with DBFS paths:
 import argparse
 import logging
 from pyspark.sql import SparkSession, functions as F
-from pyspark.sql.types import (
-    StructType, StructField, StringType, LongType
-)
+from pyspark.sql.types import StructType, StructField, LongType
 
 REQUIRED_COLUMNS = [
     "order_id", "order_date", "customer_id", "product",
@@ -45,7 +43,8 @@ def transform_orders(raw):
 
     normalized = (
         normalized
-        .withColumn("_parsed_date", F.to_date(F.col("order_date"), "yyyy-MM-dd"))
+        .withColumn("_parsed_timestamp", F.expr("try_to_timestamp(order_date, 'yyyy-MM-dd')"))
+        .withColumn("_parsed_date", F.to_date(F.col("_parsed_timestamp")))
         .withColumn("_quantity", F.expr("try_cast(quantity AS INT)"))
         .withColumn("_unit_price", F.expr("try_cast(unit_price AS DECIMAL(18,2))"))
     )
