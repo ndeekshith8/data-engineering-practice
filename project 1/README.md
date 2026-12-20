@@ -43,6 +43,11 @@ project 1/
 │   ├── pipeline.py
 │   └── workflow.py
 ├── tests/test_pipeline.py
+├── pyspark/
+│   ├── src/spark_pipeline.py
+│   ├── tests/test_spark_pipeline.py
+│   └── README.md
+├── databricks/README.md
 ├── requirements.txt
 └── README.md
 ```
@@ -51,7 +56,7 @@ project 1/
 
 - Python 3.10 or later for the base pipeline
 - No third-party packages for the base pipeline
-- Optional: Java and PySpark 3.4+ for the Spark extension
+- Optional: Java and PySpark 3.5+ for the Spark extension
 
 ## Run the pipeline
 
