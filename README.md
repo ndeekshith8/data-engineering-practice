@@ -17,7 +17,7 @@ A practical repository for learning Data Engineering through exercises and teste
 - `docs/` — learning roadmap and progress notes
 - `practice/` — daily exercises
 - `projects/` — complete hands-on projects
-- `project 1/` — retail sales ETL mini-project integrating concepts through Day 20, with a PySpark extension and Databricks run guide
+- `project 1/` — retail sales ETL mini-project integrating concepts through Day 20, with a PySpark extension (Spark 3.5+) and Databricks run guide
 
 ## Projects
 
